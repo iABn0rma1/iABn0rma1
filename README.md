@@ -1,8 +1,6 @@
 <div align="center">
 
-<a href="https://iabnormal.com"><img src="assets/hero.svg" alt="iABnormal. I build AI you can try right now." width="100%"></a>
-
-I'm Aman, an AI and backend engineer in India.
+<a href="https://iabnormal.com"><img src="assets/hero.svg" alt="iABnormal. An AI and backend engineer in India." width="100%"></a>
 
 ### [Start at iabnormal.com →](https://iabnormal.com)
 
