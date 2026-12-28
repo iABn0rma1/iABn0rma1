@@ -6,6 +6,13 @@
     </a>
     <div>
 
+<a href="https://openutils.vercel.app/github-profile-analyzer#user=iABn0rma1">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://openutils.vercel.app/card/iABn0rma1.svg?name=Aman+Barthwal&amp;s=1_20261228_0_35_84_2020_y00z00...o01.C03F01F01I01J00L01O02O0zO0zP00Q00R0zS00S02U03U04U04U0zb00c00f00h02j00o01r00y00.101201201301700.z0z_Python_38_Jupyter+Notebook_29_JavaScript_9_Java_6_MATLAB_6">
+    <img alt="iABn0rma1's GitHub repositories, drawn as tree rings" title="Open iABn0rma1's report" src="https://openutils.vercel.app/card/iABn0rma1.svg?theme=light&amp;name=Aman+Barthwal&amp;s=1_20261228_0_35_84_2020_y00z00...o01.C03F01F01I01J00L01O02O0zO0zP00Q00R0zS00S02U03U04U04U0zb00c00f00h02j00o01r00y00.101201201301700.z0z_Python_38_Jupyter+Notebook_29_JavaScript_9_Java_6_MATLAB_6" width="500">
+  </picture>
+</a>
+
 ---
 
 [![Dribble](https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white)](https://dribbble.com/iABnormal) 
