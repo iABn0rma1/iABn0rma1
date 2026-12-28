@@ -9,7 +9,7 @@
 <a href="https://iabnormal.com/discord"><picture><source media="(max-width: 1011px)" srcset="assets/yennifer-small.svg"><img src="assets/yennifer.svg" alt="Yennifer: a Discord bot with attitude" width="48%"></picture></a>
 <a href="https://iabnormal.com/aesthetic/"><picture><source media="(max-width: 1011px)" srcset="assets/aesthetic-small.svg"><img src="assets/aesthetic.svg" alt="Aesthetic Intelligence: AI scores your photo from 1 to 10" width="48%"></picture></a>
 <a href="https://iabnormal.com/potterverse/"><picture><source media="(max-width: 1011px)" srcset="assets/potterverse-small.svg"><img src="assets/potterverse.svg" alt="Potterverse: step into the wizarding world" width="48%"></picture></a>
-<a href="https://openutils.vercel.app"><picture><source media="(max-width: 1011px)" srcset="assets/openutils-small.svg"><img src="assets/openutils.svg" alt="OpenUtils: 11 free developer tools in your browser" width="48%"></picture></a>
+<a href="https://openutils.vercel.app"><picture><source media="(max-width: 1011px)" srcset="assets/openutils-small.svg"><img src="assets/openutils.svg" alt="OpenUtils: 12 free developer tools in your browser" width="48%"></picture></a>
 
 ## The city I'm building
 
