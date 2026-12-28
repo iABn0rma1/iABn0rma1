@@ -1,39 +1,36 @@
 <div align="center">
 
-# I build AI you can try right now
+<a href="https://iabnormal.com"><img src="assets/hero.svg" alt="iABnormal. I build AI you can try right now." width="100%"></a>
 
-**See it all at [iabnormal.com](https://iabnormal.com)**
+I'm Aman, an AI and backend engineer in India. Every window below is a live project: pick one and step inside.
 
-</div>
+### [Start at iabnormal.com →](https://iabnormal.com)
 
-| Try it live | What it does |
-|---|---|
-| **[Yennifer](https://iabnormal.com/discord)** | A Discord bot with attitude. She chats in character and helps run your server. |
-| **[Aesthetic Intelligence](https://iabnormal.com/aesthetic/)** | Drop in a photo and AI scores how good it looks, from 1 to 10. |
-| **[AnyDownloader](https://iabnormal.com/anydownloader/)** | Paste a link, get the video, music or file. |
-| **[Potterverse](https://iabnormal.com/potterverse/)** | An interactive archive of the wizarding world. |
-| **[OpenUtils](https://openutils.vercel.app)** | Free developer tools that run in your browser. |
+## Pick a window
 
-I'm Aman, an AI and backend engineer in India, working mostly in Python. Say hello at [whois@iabnormal.com](mailto:whois@iabnormal.com).
+<a href="https://iabnormal.com/discord"><img src="assets/yennifer.svg" alt="Yennifer: a Discord bot with attitude" width="412"></a>
+<a href="https://iabnormal.com/aesthetic/"><img src="assets/aesthetic.svg" alt="Aesthetic Intelligence: AI scores your photo from 1 to 10" width="412"></a>
+<a href="https://iabnormal.com/potterverse/"><img src="assets/potterverse.svg" alt="Potterverse: step into the wizarding world" width="412"></a>
+<a href="https://openutils.vercel.app"><img src="assets/openutils.svg" alt="OpenUtils: 13 free developer tools in your browser" width="412"></a>
+<a href="https://iabnormal.com/anydownloader/"><img src="assets/anydownloader.svg" alt="AnyDownloader: see what any link offers, downloads by invite" width="412"></a>
+<a href="https://wallpaper-hub.vercel.app"><img src="assets/wallpaperhub.svg" alt="WallpaperHub: find your next wallpaper" width="412"></a>
 
-<div align="center">
+## The city I'm building
+
+Every floor is one of my repositories. Click the skyline to see the story behind it.
 
 <a href="https://openutils.vercel.app/github-profile-analyzer#user=iABn0rma1">
   <img alt="iABn0rma1's GitHub repositories, drawn as a city skyline" title="Open iABn0rma1's report" src="https://openutils.vercel.app/card/iABn0rma1.svg?look=skyline&amp;name=Aman+Barthwal&amp;s=1_20261228_0_35_84_2020_y00z00...o01.C03F01F01I01J00L01O02O0zO0zP00Q00R0zS00S02U03U04U04U0zb00c00f00h02j00o01r00y00.101201201301700.z0z_Python_38_Jupyter+Notebook_29_JavaScript_9_Java_6_MATLAB_6" width="500">
 </a>
 
-<a href="https://discordapp.com/users/1185264903670485073">
-<img src="https://lanyard.cnrad.dev/api/1185264903670485073?idleMessage=Probably%20brainstorming..." alt="Discord Presence">
-</a>
+## Say hello
 
----
+**[whois@iabnormal.com](mailto:whois@iabnormal.com)**
 
-[![Dribble](https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white)](https://dribbble.com/iABnormal) 
-[![HackerRank](https://img.shields.io/badge/-Hackerrank-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white)](https://www.hackerrank.com/profile/amanbarthwal0110) 
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=Kaggle&logoColor=white)](https://www.kaggle.com/amanbarthwal)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](http://linkedin.com/in/aman-barthwal-iabn0rma1/) 
-[![Research Gate](https://img.shields.io/badge/Research_Gate-00CCBB.svg?&style=for-the-badge&logo=ResearchGate&logoColor=white)](https://www.researchgate.net/profile/Aman-Barthwal)
-[![Portfolio](https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=About.me&logoColor=white)](https://iabnormal.com)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge)](mailto:whois@iabnormal.com?subject=Subject%20Of%20Matter)
+<a href="https://dribbble.com/iABnormal"><img src="https://img.shields.io/badge/Dribbble-2f1a48?style=for-the-badge&logo=dribbble&logoColor=ff7ab8" alt="Dribbble"></a>
+<a href="https://linkedin.com/in/aman-barthwal-iabn0rma1/"><img src="https://img.shields.io/badge/LinkedIn-2f1a48?style=for-the-badge&logo=linkedin&logoColor=ff7ab8" alt="LinkedIn"></a>
+<a href="https://www.kaggle.com/amanbarthwal"><img src="https://img.shields.io/badge/Kaggle-2f1a48?style=for-the-badge&logo=kaggle&logoColor=ff7ab8" alt="Kaggle"></a>
+<a href="https://www.hackerrank.com/profile/amanbarthwal0110"><img src="https://img.shields.io/badge/HackerRank-2f1a48?style=for-the-badge&logo=hackerrank&logoColor=ff7ab8" alt="HackerRank"></a>
+<a href="https://www.researchgate.net/profile/Aman-Barthwal"><img src="https://img.shields.io/badge/ResearchGate-2f1a48?style=for-the-badge&logo=researchgate&logoColor=ff7ab8" alt="ResearchGate"></a>
 
 </div>
