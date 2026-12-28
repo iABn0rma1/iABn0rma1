@@ -2,22 +2,22 @@
 
 <a href="https://iabnormal.com"><img src="assets/hero.svg" alt="iABnormal. I build AI you can try right now." width="100%"></a>
 
-I'm Aman, an AI and backend engineer in India. Every window below is a live project: pick one and step inside.
+I'm Aman, an AI and backend engineer in India.
 
 ### [Start at iabnormal.com →](https://iabnormal.com)
 
 ## Pick a window
 
-<a href="https://iabnormal.com/discord"><img src="assets/yennifer.svg" alt="Yennifer: a Discord bot with attitude" width="412"></a>
-<a href="https://iabnormal.com/aesthetic/"><img src="assets/aesthetic.svg" alt="Aesthetic Intelligence: AI scores your photo from 1 to 10" width="412"></a>
-<a href="https://iabnormal.com/potterverse/"><img src="assets/potterverse.svg" alt="Potterverse: step into the wizarding world" width="412"></a>
-<a href="https://openutils.vercel.app"><img src="assets/openutils.svg" alt="OpenUtils: 13 free developer tools in your browser" width="412"></a>
-<a href="https://iabnormal.com/anydownloader/"><img src="assets/anydownloader.svg" alt="AnyDownloader: see what any link offers, downloads by invite" width="412"></a>
-<a href="https://wallpaper-hub.vercel.app"><img src="assets/wallpaperhub.svg" alt="WallpaperHub: find your next wallpaper" width="412"></a>
+<a href="https://iabnormal.com/discord"><picture><source media="(max-width: 767px)" srcset="assets/yennifer-small.svg"><img src="assets/yennifer.svg" alt="Yennifer: a Discord bot with attitude" width="48%"></picture></a>
+<a href="https://iabnormal.com/aesthetic/"><picture><source media="(max-width: 767px)" srcset="assets/aesthetic-small.svg"><img src="assets/aesthetic.svg" alt="Aesthetic Intelligence: AI scores your photo from 1 to 10" width="48%"></picture></a>
+<a href="https://iabnormal.com/potterverse/"><picture><source media="(max-width: 767px)" srcset="assets/potterverse-small.svg"><img src="assets/potterverse.svg" alt="Potterverse: step into the wizarding world" width="48%"></picture></a>
+<a href="https://openutils.vercel.app"><picture><source media="(max-width: 767px)" srcset="assets/openutils-small.svg"><img src="assets/openutils.svg" alt="OpenUtils: 13 free developer tools in your browser" width="48%"></picture></a>
+<a href="https://iabnormal.com/anydownloader/"><picture><source media="(max-width: 767px)" srcset="assets/anydownloader-small.svg"><img src="assets/anydownloader.svg" alt="AnyDownloader: see what any link offers, downloads by invite" width="48%"></picture></a>
+<a href="https://wallpaper-hub.vercel.app"><picture><source media="(max-width: 767px)" srcset="assets/wallpaperhub-small.svg"><img src="assets/wallpaperhub.svg" alt="WallpaperHub: find your next wallpaper" width="48%"></picture></a>
 
 ## The city I'm building
 
-Every floor is one of my repositories. Click the skyline to see the story behind it.
+Every floor is one of my repositories.
 
 <a href="https://openutils.vercel.app/github-profile-analyzer#user=iABn0rma1">
   <img alt="iABn0rma1's GitHub repositories, drawn as a city skyline" title="Open iABn0rma1's report" src="https://openutils.vercel.app/card/iABn0rma1.svg?look=skyline&amp;name=Aman+Barthwal&amp;s=1_20261228_0_35_84_2020_y00z00...o01.C03F01F01I01J00L01O02O0zO0zP00Q00R0zS00S02U03U04U04U0zb00c00f00h02j00o01r00y00.101201201301700.z0z_Python_38_Jupyter+Notebook_29_JavaScript_9_Java_6_MATLAB_6" width="500">
