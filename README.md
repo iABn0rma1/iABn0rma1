@@ -12,8 +12,6 @@ I'm Aman, an AI and backend engineer in India.
 <a href="https://iabnormal.com/aesthetic/"><picture><source media="(max-width: 1011px)" srcset="assets/aesthetic-small.svg"><img src="assets/aesthetic.svg" alt="Aesthetic Intelligence: AI scores your photo from 1 to 10" width="48%"></picture></a>
 <a href="https://iabnormal.com/potterverse/"><picture><source media="(max-width: 1011px)" srcset="assets/potterverse-small.svg"><img src="assets/potterverse.svg" alt="Potterverse: step into the wizarding world" width="48%"></picture></a>
 <a href="https://openutils.vercel.app"><picture><source media="(max-width: 1011px)" srcset="assets/openutils-small.svg"><img src="assets/openutils.svg" alt="OpenUtils: 13 free developer tools in your browser" width="48%"></picture></a>
-<a href="https://iabnormal.com/anydownloader/"><picture><source media="(max-width: 1011px)" srcset="assets/anydownloader-small.svg"><img src="assets/anydownloader.svg" alt="AnyDownloader: see what any link offers, downloads by invite" width="48%"></picture></a>
-<a href="https://wallpaper-hub.vercel.app"><picture><source media="(max-width: 1011px)" srcset="assets/wallpaperhub-small.svg"><img src="assets/wallpaperhub.svg" alt="WallpaperHub: find your next wallpaper" width="48%"></picture></a>
 
 ## The city I'm building
 
